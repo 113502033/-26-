@@ -1,0 +1,81 @@
+{
+  "period": {
+    "start": "2026-03-01",
+    "end": "2026-06-30"
+  },
+  "platforms": [
+    "Line",
+    "Dcard"
+  ],
+  "calendar": {
+    "eve_dates": [
+      "2026-04-02",
+      "2026-04-30",
+      "2026-06-18"
+    ],
+    "holiday_dates": [
+      "2026-03-01",
+      "2026-04-03",
+      "2026-04-04",
+      "2026-04-05",
+      "2026-04-06",
+      "2026-05-01",
+      "2026-05-02",
+      "2026-05-03",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21"
+    ]
+  },
+  "scenario_days": {
+    "weekday": 80,
+    "weekend": 28,
+    "eve": 3,
+    "holiday": 11
+  },
+  "_note": "DEMO ONLY：數字由 examples/sim_normal.csv 反推，僅供示範腳本，不是組別的真實資料",
+  "lambda": {
+    "weekday": {
+      "Line": 0.3,
+      "Dcard": 0.25
+    },
+    "weekend": {
+      "Line": 0.8,
+      "Dcard": 0.6
+    },
+    "eve": {
+      "Line": 1.8,
+      "Dcard": 1.5
+    },
+    "holiday": {
+      "Line": 2.2,
+      "Dcard": 1.7
+    }
+  },
+  "claims": {
+    "total": 139,
+    "platform_total": {
+      "Line": 79,
+      "Dcard": 60
+    },
+    "scenario_total": {
+      "holiday": 43,
+      "weekday": 44,
+      "weekend": 42,
+      "eve": 10
+    },
+    "scenario_mean": {
+      "weekday": 0.55,
+      "weekend": 1.5,
+      "eve": 3.33,
+      "holiday": 3.91
+    },
+    "peak_share_scenarios": [
+      "eve",
+      "holiday"
+    ],
+    "peak_share_pct": 38.1,
+    "days_with_demand": 69,
+    "one_sided_pct": 66.7
+  }
+}

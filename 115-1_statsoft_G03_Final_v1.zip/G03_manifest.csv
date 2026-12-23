@@ -1,0 +1,40 @@
+﻿檔名,用途,版本,公開或受限,相對路徑或穩定連結
+index.htm,網站首頁（NCCU TaxiShare 深綠暖金高對比公開成果入口）,final-v1.0,公開,G03/index.htm
+style.css,網站樣式表（深綠底框架、暖金重點、高對比淺色卡片與 RWD）,final-v1.0,公開,G03/assets/style.css
+app.js,網站輕量互動腳本（導覽高亮、手機選單、FAQ、ROUND_HALF_UP 車資試算）,final-v1.0,公開,G03/assets/app.js
+demand_heatmap.svg,圖 1：2026/03–06 每日共乘模擬需求熱力圖（由 simulation.csv 繪製）,final-v1.0,公開,G03/assets/demand_heatmap.svg
+scenario_avg.svg,圖 2：四類日期情境日均共乘需求比較圖,final-v1.0,公開,G03/assets/scenario_avg.svg
+platform_fragmentation.svg,圖 3：Line 與 Dcard 雙平台需求碎片化分布圖,final-v1.0,公開,G03/assets/platform_fragmentation.svg
+G03_Report.docx,期末書面報告可編輯原檔（Word）,final-v1.0,公開,G03/report/G03_Report.docx
+G03_Report.pdf,期末書面報告 PDF（由 期末書面報告-2.pdf 更名）,final-v1.0,公開,G03/report/G03_Report.pdf
+G03_Slides.pptx,期末簡報可編輯原檔（PPTX，由 Canva 匯出檔更名）,final-v1.0,公開,G03/slides/G03_Slides.pptx
+G03_Slides.pdf,期末簡報 PDF（21 頁，Canva 匯出）,final-v1.0,公開,G03/slides/G03_Slides.pdf
+G03_Video_Link.md,專題影片 Google 雲端觀看連結與檢核提醒（連結待填）,待補齊,公開,G03/media/G03_Video_Link.md
+G03_Video_Subtitles.srt,專題影片中文字幕（SRT，190 段，總長 00:10:41）,final-v1.0,公開,G03/media/G03_Video_Subtitles.srt
+G03_Video_Transcript.txt,專題影片純文字逐字稿（由 SRT 轉出）,final-v1.0,公開,G03/media/G03_Video_Transcript.txt
+G03_Video.mp4,專題成果影片 MP4（27.2 MB；由 .gitignore 排除，另傳教師指定 Google 雲端硬碟）,final-v1.0,受限（另傳雲端）,本地保留，不上傳 GitHub；另傳教師指定 Google 雲端硬碟
+G03_Proposal.md,專題提案與範圍確認表（附錄 A）,final-v1.0,公開,G03/docs/G03_Proposal.md
+G03_Data_Dictionary.md,資料字典、SHA-256 快照與品質清理紀錄,final-v1.0,公開,G03/docs/G03_Data_Dictionary.md
+G03_Meeting_Summary.md,4 次會議摘要與決策紀錄（11/12、11/19、11/26、12/10）,final-v1.0,公開,G03/docs/G03_Meeting_Summary.md
+G03_Team_Roles.md,成員分工與交叉審查表,final-v1.0,公開,G03/docs/G03_Team_Roles.md
+G03_Testing_Log.md,網站測試 T01–T04、數據核對與待修項 F01–F05,final-v1.0,公開,G03/docs/G03_Testing_Log.md
+G03_AI_Disclosure.md,AI 工具揭露、十段 Lovable Prompts 評量與除錯表,final-v1.0,公開,G03/docs/G03_AI_Disclosure.md
+G03_License_List.md,程式、資料、圖表、字型、簡報與影片來源授權清單,final-v1.0,公開,G03/docs/G03_License_List.md
+README.md,可重現性分析說明（環境、執行指令、預期基準與已知問題）,final-v1.0,公開,G03/repro/README.md
+G03_Simulation_Data.xlsx,原始模擬 Excel 備份（唯讀保留；244 列）,final-v1.0,公開,G03/repro/G03_Simulation_Data.xlsx
+simulation.csv,清理後標準模擬資料（244 列；欄位 date/platform/scenario/count）,final-v1.0,公開,G03/repro/simulation.csv
+G03_Repro_Check.py,免額外套件 Python 3 獨立數值與完整性驗證腳本,final-v1.0,公開,G03/repro/G03_Repro_Check.py
+G03_Repro_Guide.md,非主要作者獨立重跑驗收指南與紀錄表（待填）,待補齊,公開,G03/repro/G03_Repro_Guide.md
+G03_Repo_Info.md,GitHub Repository 連結與固定版本 final-v1.0 資訊（待填）,待補齊,公開,G03/repro/G03_Repo_Info.md
+skill_runs.md,Skill A/B 真實執行紀錄表（待回填實測欄位）,待補齊,公開,G03/repro/repo_skills/docs/skill_runs.md
+README.md,skills/ 目錄說明檔,final-v1.0,公開,G03/repro/repo_skills/skills/README.md
+SKILL.md,Skill A 規格：poisson-sim-figure-auditor,final-v1.0,公開,G03/repro/repo_skills/skills/poisson-sim-figure-auditor/SKILL.md
+check_sim.py,Skill A 檢核腳本（C0–C12）,final-v1.0,公開,G03/repro/repo_skills/skills/poisson-sim-figure-auditor/check_sim.py
+claims_report.json,Skill A 報告宣稱數值設定檔,final-v1.0,公開,G03/repro/repo_skills/skills/poisson-sim-figure-auditor/claims_report.json
+SKILL.md,Skill B 規格：web-prototype-qa-auditor,final-v1.0,公開,G03/repro/repo_skills/skills/web-prototype-qa-auditor/SKILL.md
+check_fare.py,Skill B 車資分攤檢核腳本（ROUND_HALF_UP）,final-v1.0,公開,G03/repro/repo_skills/skills/web-prototype-qa-auditor/check_fare.py
+test_cases.csv,Skill B 測試案例表（由 Numbers 原樣匯出；check_fare.py 檢出 C2/C4 FAIL、E1–E6 PENDING）,待修正,公開,G03/repro/repo_skills/skills/web-prototype-qa-auditor/test_cases.csv
+G03_Test_Cases_Backup.numbers,Skill B 原始 Apple Numbers 備份檔,final-v1.0,公開,G03/repro/repo_skills/skills/web-prototype-qa-auditor/G03_Test_Cases_Backup.numbers
+G03_manifest.csv,公開成果包檔案清單與公開／受限標示,final-v1.0,公開,G03_manifest.csv
+LINE_Dcard_Raw_Posts,LINE 11 則與 Dcard 11 則原始貼文（因權利與隱私不公開原文）,final-v1.0,受限,不公開；僅於 G03/docs/G03_Data_Dictionary.md 提供去識別彙整說明與模擬替代資料
+教師私密收件區,各人反思（800–1200 字）、保密組內互評、附錄 D 簽名同意書、受限資料與完整稽核紀錄,final-v1.0,受限,不上傳 GitHub 或公開成果包；另行繳交至教師私密收件區

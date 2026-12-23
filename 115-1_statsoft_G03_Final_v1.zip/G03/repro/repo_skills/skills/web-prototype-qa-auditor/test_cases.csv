@@ -1,0 +1,12 @@
+case_id,origin,destination,passengers,expected_result,site_result,site_total_fare,site_per_person,site_saving,site_saving_pct
+C1,政大校門口,台北車站,4,ok,ok,400,100,300,75
+C2,政大校門口,台北車站,3,ok,ok,400,134,267,67
+C3,政大校門口,台北車站,1,ok,ok,400,400,0,0
+C4,政大校門口,動物園站,2,ok,ok,250,75,75,50
+C5,台北車站,政大校門口,2,ok,ok,350,175,175,50
+E1,政大校門口,政大校門口,2,blocked,,,,,
+E2,動物園站,動物園站,2,blocked,,,,,
+E3,台北車站,台北車站,2,blocked,,,,,
+E4,政大校門口,台北車站,0,blocked,,,,,
+E5,政大校門口,台北車站,5,blocked,,,,,
+E6,政大校門口,台北車站,2.5,blocked,,,,,

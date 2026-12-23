@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-labelledby="pf-title pf-desc" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif">
+<title id="pf-title">雙平台需求碎片化分布</title>
+<desc id="pf-desc">全部 80 個有需求日中 70.0% 僅單一平台出現需求；一般日 66 個有需求日中高達 84.8% 僅單邊出現需求；連假 14 天則 100% 雙平台同時有需求。</desc>
+<rect width="640" height="250" rx="12" fill="#ffffff" stroke="#d9e4de"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#103d2d">圖 3｜Line 與 Dcard 雙平台需求碎片化分析</text>
+<text x="24" y="49" font-size="11.5" fill="#4b6358">比例基準：該類日期中有共乘需求之天數（總計 122 天中 42 天兩平台皆無需求）</text>
+<text x="173" y="95" text-anchor="end" font-size="12" font-weight="600" fill="#1e293b">全部有需求日 (80 天)</text>
+<rect x="185.0" y="76" width="146.6" height="28" fill="#134e3a"/>
+<text x="258.3" y="94" text-anchor="middle" font-size="10.5" fill="#ffffff">34</text>
+<rect x="331.6" y="76" width="94.9" height="28" fill="#4f9d7c"/>
+<text x="379.1" y="94" text-anchor="middle" font-size="10.5" fill="#ffffff">22</text>
+<rect x="426.5" y="76" width="103.5" height="28" fill="#d97706"/>
+<text x="478.2" y="94" text-anchor="middle" font-size="10.5" fill="#ffffff">24</text>
+<text x="540" y="94" font-size="11.5" font-weight="600" fill="#334155">單邊 70.0%</text>
+<text x="173" y="143" text-anchor="end" font-size="12" font-weight="600" fill="#1e293b">一般日活躍 (66 天)</text>
+<rect x="185.0" y="124" width="177.7" height="28" fill="#134e3a"/>
+<text x="273.9" y="142" text-anchor="middle" font-size="10.5" fill="#ffffff">34</text>
+<rect x="362.7" y="124" width="115.0" height="28" fill="#4f9d7c"/>
+<text x="420.2" y="142" text-anchor="middle" font-size="10.5" fill="#ffffff">22</text>
+<rect x="477.7" y="124" width="52.3" height="28" fill="#d97706"/>
+<text x="503.9" y="142" text-anchor="middle" font-size="10.5" fill="#ffffff">10</text>
+<text x="540" y="142" font-size="11.5" font-weight="600" fill="#334155">單邊 84.8%</text>
+<text x="173" y="191" text-anchor="end" font-size="12" font-weight="600" fill="#1e293b">連假／前夕 (14 天)</text>
+<rect x="185.0" y="172" width="345.0" height="28" fill="#d97706"/>
+<text x="357.5" y="190" text-anchor="middle" font-size="10.5" fill="#ffffff">14</text>
+<text x="540" y="190" font-size="11.5" font-weight="600" fill="#334155">雙邊 100.0%</text>
+<rect x="185" y="216" width="14" height="14" rx="3" fill="#134e3a"/>
+<text x="205" y="227" font-size="11" fill="#334155">僅 Line（天）</text>
+<rect x="301" y="216" width="14" height="14" rx="3" fill="#4f9d7c"/>
+<text x="321" y="227" font-size="11" fill="#334155">僅 Dcard（天）</text>
+<rect x="417" y="216" width="14" height="14" rx="3" fill="#d97706"/>
+<text x="437" y="227" font-size="11" fill="#334155">雙平台同時有需求（天）</text>
+</svg>

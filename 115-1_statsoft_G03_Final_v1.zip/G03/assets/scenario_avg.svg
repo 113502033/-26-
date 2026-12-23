@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-labelledby="sc-title sc-desc" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif">
+<title id="sc-title">四類日期情境之日均共乘需求比較</title>
+<desc id="sc-desc">一般平日 0.53、一般週末 1.39、連假前夕 3.33、真實連假 3.91 趟/日，對照全期平均 1.10 趟/日。</desc>
+<rect width="640" height="290" rx="12" fill="#ffffff" stroke="#d9e4de"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#103d2d">圖 2｜四類日期情境之日均共乘需求（趟／日）</text>
+<text x="24" y="49" font-size="11.5" fill="#4b6358">資料來源：G03/repro/simulation.csv（全期 122 天總平均 1.10 趟／日）</text>
+<line x1="60" y1="225.0" x2="604" y2="225.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="52" y="229.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+<line x1="60" y1="191.7" x2="604" y2="191.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="52" y="195.7" text-anchor="end" font-size="11" fill="#64748b">1</text>
+<line x1="60" y1="158.3" x2="604" y2="158.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="52" y="162.3" text-anchor="end" font-size="11" fill="#64748b">2</text>
+<line x1="60" y1="125.0" x2="604" y2="125.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="52" y="129.0" text-anchor="end" font-size="11" fill="#64748b">3</text>
+<line x1="60" y1="91.7" x2="604" y2="91.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="52" y="95.7" text-anchor="end" font-size="11" fill="#64748b">4</text>
+<line x1="60" y1="188.4" x2="604" y2="188.4" stroke="#134e3a" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="600" y="182.4" text-anchor="end" font-size="10.5" font-weight="600" fill="#134e3a">全期平均 1.10 趟/日</text>
+<rect x="92" y="207.5" width="78" height="17.5" rx="6" fill="#64a38a"/>
+<text x="131.0" y="189.5" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">0.53</text>
+<text x="131.0" y="203.5" text-anchor="middle" font-size="10" fill="#475569">基準 1.0x</text>
+<text x="131.0" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">一般平日</text>
+<text x="131.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748b">(80 天)｜共 42 趟</text>
+<rect x="218" y="178.6" width="78" height="46.4" rx="6" fill="#2e8560"/>
+<text x="257.0" y="160.6" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">1.39</text>
+<text x="257.0" y="174.6" text-anchor="middle" font-size="10" fill="#475569">平日 2.7x</text>
+<text x="257.0" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">一般週末</text>
+<text x="257.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748b">(28 天)｜共 39 趟</text>
+<rect x="344" y="113.9" width="78" height="111.1" rx="6" fill="#d97706"/>
+<text x="383.0" y="95.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">3.33</text>
+<text x="383.0" y="109.9" text-anchor="middle" font-size="10" fill="#475569">平日 6.3x</text>
+<text x="383.0" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">連假前夕</text>
+<text x="383.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748b">(3 天)｜共 10 趟</text>
+<rect x="470" y="94.7" width="78" height="130.3" rx="6" fill="#b91c1c"/>
+<text x="509.0" y="76.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">3.91</text>
+<text x="509.0" y="90.7" text-anchor="middle" font-size="10" fill="#475569">平日 7.4x</text>
+<text x="509.0" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">真實連假</text>
+<text x="509.0" y="260" text-anchor="middle" font-size="10.5" fill="#64748b">(11 天)｜共 43 趟</text>
+<line x1="60" y1="225" x2="604" y2="225" stroke="#94a3b8" stroke-width="1.2"/>
+</svg>
