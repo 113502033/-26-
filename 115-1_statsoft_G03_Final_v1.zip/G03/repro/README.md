@@ -10,6 +10,13 @@
 - **交件版本標籤（Tag / Release）**：`final-v1.0`（待上傳後建立並填入 commit SHA，詳見 [G03_Repo_Info.md](./G03_Repo_Info.md)）
 - **成果入口**：`../index.htm`
 - **授權說明**：詳見 `../docs/G03_License_List.md`
+- ## 交件版本（final-v1.0）
+- Release：[final-v1.0](https://github.com/113502033/-26-/releases/tag/final-v1.0
+)
+- 對應 commit：`4337000`
+- 附件：書面報告（DOCX／PDF）、簡報（PPTX／PDF）、成果包 ZIP
+- 影片：依課程規定上傳教師指定 Google 雲端硬碟，連結：【貼上連結】
+- 說明：final-v1.0 之後的 commit 僅更新連結與文件說明，不更動分析結果。
 
 ## 2. 本資料夾檔案說明
 
